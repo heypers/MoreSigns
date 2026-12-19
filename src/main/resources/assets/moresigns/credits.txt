@@ -1,0 +1,15 @@
+Каталог знаков и примеры изображений
+https://ru.wikipedia.org/wiki/Дорожные_знаки_России
+
+За каждым рисунком в catalog.tsv сохранён URL изображения Wikimedia Commons.
+Сведения об авторе и лицензии приводятся на странице исходного файла в Wikimedia Commons.
+Переход к странице файла: https://commons.wikimedia.org/wiki/File: и имя файла SVG
+из ссылки в последнем столбце.
+
+Сверка нумерации и допустимого жёлтого фона: ГОСТ Р 52290-2024, п. 3.2 и приложение А.
+https://protect.gost.ru/gost/details/39b75217-29bd-492b-94f4-c0dccb72b299
+
+TrafficCraft © MrJulsen и участники проекта. Лицензия GPL-3.0-or-later.
+https://modrinth.com/mod/trafficcraft
+https://github.com/MisterJulsen/TrafficCraft/tree/mc/1.20.1
+
